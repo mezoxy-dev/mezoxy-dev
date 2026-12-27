@@ -1,60 +1,57 @@
-<!-- ============ HEADER ============ -->
-<div align="center">
+# Mustafa Mehmet Aslandağ
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mustafa%20Mehmet%20Aslanda%C4%9F&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Engineering%20%40%20Kocaeli%20University&descAlignY=58&descSize=16" width="100%"/>
+**Information Systems Engineering student at Kocaeli University, focused on software development**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Machine+Learning+%26+Computer+Vision;Microservices+%7C+Go+%7C+Python+%7C+Java;Game+Dev+%26+Cybersecurity+Enthusiast" alt="Typing SVG" />
-</a>
+[LinkedIn](https://www.linkedin.com/in/mustafa-mehmet-aslandag/) · [Email](mailto:aslandagm.mehmet37@gmail.com)
 
-<p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:aslandagm.mehmet37@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=mezoxy-dev&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS"/>
-</p>
+## About
 
-</div>
+I'm a 4th-year student in a software-oriented engineering program that also covers systems, networks, hardware, operating systems, business and management.
 
----
+- Full Stack Software Engineer Intern at **Mecode Bilişim** (KOÜ Teknopark), July–August 2026: end-to-end web development, manual and automated testing
+- Currently learning cybersecurity and DevOps
 
-## 👋 About Me
+## Projects
 
-I'm a 4th-year **Information Systems Engineering** student at **Kocaeli University**, building things across the stack — from microservice backends and web apps to deep learning models and games.
+### [Online Exam System](https://github.com/mezoxy-dev/online-exam-system-java-spring-android)
+Exam platform with a teacher web panel and a student Android app, built on Spring Boot microservices with an API gateway and Docker Compose.
+**My part:** web and Android interfaces, API endpoint tests; contributed to the microservice architecture. *Team of 2.*
+`Java` `Spring Boot` `Android` `PostgreSQL` `MongoDB` `Redis`
 
-- 💼 **Full Stack Software Engineer Intern** @ Mecode Bilişim (KOÜ Teknopark) — Summer 2026: end-to-end web development, manual & automated testing
-- 🧠 Working on **computer vision** (vision transformers) and **time-series anomaly detection**
-- 🕸️ Interested in **microservices, graph algorithms, cybersecurity** and **AI**
-- 🎮 Outside of work: games, game dev and finance
-- 📫 Open to internship & junior opportunities — feel free to reach out!
+### [Event Booking Microservices](https://github.com/mezoxy-dev/event-microservice-learning-app)
+Dispatcher (API gateway), auth, event and booking services with isolated networking. The dispatcher was built test-first, and the system was load-tested with k6 at 500 virtual users. *Team of 2.*
+`Go` `MongoDB` `Docker` `TDD` `k6`
 
----
+### [AI-Assisted Todo App](https://github.com/mezoxy-dev/todo-app)
+Local single-user Kanban board where the Gemini API sorts new todos into categories, with drag-and-drop to override it. Packaged with Docker.
+`Go` `SQLite` `React` `TypeScript` `Docker`
 
-## 🛠️ Tech Stack
+### [Time-Series Anomaly Detection](https://github.com/mezoxy-dev/probabilistic-automata-n-dl-algorithms-with-timeseries_data)
+Comparison of LSTM, GRU and 1D-CNN models with an interpretable probabilistic automaton (PAA + SAX) on the SKAB and BATADAL industrial datasets.
+`Python` `TensorFlow/Keras`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,go,cs,js,html,css&perline=7" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,flask,unity,docker,postgres,mongodb&perline=7" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea,postman&perline=6" />
-</p>
+### [Social Network Analysis](https://github.com/mezoxy-dev/social_network_analytics_app)
+Desktop app that models relationships as a graph: shortest paths (Dijkstra, A*), community detection, graph coloring and visualization. *Team of 2.*
+`Python` `PyQt5`
 
----
+### [Mobil Bayii](https://github.com/mezoxy-dev/mobil-bayii)
+Android dealer management app for products, stock, customers and orders, on a normalized SQLite database. *Team of 3, app developer.*
+`Kotlin` `SQLite`
 
-## 🚀 Featured Projects
+### [Megazort](https://github.com/mezoxy-dev/megazort-the-game-3d-tps-bullethell)
+3D third-person shooter / bullet-hell game demo.
+**My part:** procedural level design. *Team of 3.*
+`C#` `Unity`
 
-| Project | Description | Stack |
-|---|---|---|
-| 🚗 **Vehicle Body Type Classification** <!-- repo linkini ekle --> | Scraped & labeled a Turkish used-car image dataset, fine-tuned a **Swin Transformer** and served it in a web app that predicts a car's body type. Part of a group benchmark of ViT, DeiT, BEiT, Swin & DINOv2. | Python · PyTorch · Web |
-| 📈 **Time-Series Anomaly Detection** <!-- repo linkini ekle --> | Compares deep learning models (**LSTM, GRU, 1D-CNN**) with probabilistic automata (**PAA + SAX**) on the SKAB & BATADAL industrial datasets. | Python · Deep Learning |
-| 🕸️ [**Social Network Analytics**](https://github.com/mezoxy-dev/social_network_analytics_app) | Models relationships as a graph — dynamic network management, shortest paths, community detection, graph coloring and visualization. | Python · Graphs |
-| ⚙️ [**Event Microservice App**](https://github.com/mezoxy-dev/event-microservice-learning-app) | Microservice architecture with an API Gateway (dispatcher), built test-first with **TDD** for scalable, secure, independent services. | Go · Microservices · TDD |
-| 🎮 [**Megazort**](https://github.com/mezoxy-dev/megazort-the-game-3d-tps-bullethell) | Third-person shooter / bullet-hell game demo built with a team. | C# · Unity |
+### Vehicle Body Type Classification
+Group project using vision transformers to predict a car's body type from a photo.
+**My part:** model fine-tuning.
+`Python` `PyTorch`
 
----
+## Skills
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
-
-</div>
+- **Languages:** Java, Go, Python, Kotlin, C#, JavaScript, TypeScript
+- **Backend and mobile:** Spring Boot, microservices, REST APIs, Android
+- **Frontend:** React
+- **Data:** PostgreSQL, MongoDB, Redis, SQLite
+- **Tools and testing:** Git, Docker, k6
